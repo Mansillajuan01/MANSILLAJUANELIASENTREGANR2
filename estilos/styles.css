@@ -1,0 +1,51 @@
+/*Comentario*/
+
+@import url('https://fonts.googleapis.com/css2?family=Changa+One:ital@0;1&display=swap');
+
+
+/*Body*/
+body{
+    font-family: "Changa One";
+    background-color: #000000;
+}
+
+/*header*/
+header ul a{
+    list-style: none;
+    color: #ff0000;
+    text-decoration: none;
+}
+
+header img{
+    height: 200px;
+    width: auto;
+}
+
+/*Main*/
+
+
+
+
+/*Comun*/
+.texto_rojo{
+    color: #ff0000;
+}
+
+figcaption{
+    color:#ffffff;
+}
+
+p{
+    color: #00ffff;
+}
+
+figure img{
+    height: 400px ;
+    width: auto;
+}
+
+iframe{
+    height: 200px;
+    width: auto;
+}
+
